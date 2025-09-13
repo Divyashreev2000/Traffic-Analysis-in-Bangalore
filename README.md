@@ -66,4 +66,4 @@ pip install -r requirements.txt
 - Recommendations and Insights
 
 ## Contact
-For any questions or issues, please reach out to [Your Contact Information]
+For any questions or issues, please reach out to me.
